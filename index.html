@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memoria.com.br</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>JOGO DA MEMÓRIA</h1>
+      <p class="intro">Encontre os cinco pares para completar o desafio.</p>
+    </header>
+
+    <section class="toolbar" aria-label="Placar">
+      <div class="score"><span>Jogadas</span><strong id="moves">0</strong></div>
+      <div class="score"><span>Pares</span><strong id="pairs">0/5</strong></div>
+      <button id="restart" type="button">Reiniciar</button>
+    </section>
+
+    <section id="board" class="board" aria-label="Tabuleiro do jogo"></section>
+    <p id="message" class="message" aria-live="polite">Escolha duas cartas para começar.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
